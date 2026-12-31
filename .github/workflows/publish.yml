@@ -11,7 +11,7 @@ env:
 jobs:
   lint_dockerfile:
     runs-on: ubuntu-latest
-    container: hadolint/hadolint:latest-debian
+    container: hadolint/hadolint:latest-debian@sha256:e80362ee79847a065ac8055b4142aaaf6cc49e1105bef45ffc0347c69fc2bacb
     steps:
       - name: Checkout
         uses: actions/checkout@v2
